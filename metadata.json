@@ -1,0 +1,5 @@
+{
+  "name": "SnooSupply Ingredient Portal",
+  "description": "A merchant dashboard for ingredient suppliers tracking produce, grades, and orders.",
+  "requestFramePermissions": []
+}
